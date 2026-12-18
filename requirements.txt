@@ -1,0 +1,5 @@
+torch>=2.6,<3
+transformers>=4.45,<5
+openai>=1.66,<3
+google-genai>=1.0,<3
+python-dotenv>=1.0,<2
